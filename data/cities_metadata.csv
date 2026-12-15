@@ -1,0 +1,7 @@
+city_id,city,state,region,latitude,longitude,population_millions,population_source,who_pm25_24h,who_pm10_24h
+1,Chennai,Tamil Nadu,South,13.0827,80.2707,12.1,UN World Urbanization Prospects 2024,15.0,45.0
+2,Bengaluru,Karnataka,South,12.9716,77.5946,14.0,UN World Urbanization Prospects 2024,15.0,45.0
+3,Mumbai,Maharashtra,West,19.0760,72.8777,21.7,UN World Urbanization Prospects 2024,15.0,45.0
+4,Delhi,Delhi,North,28.7041,77.1025,33.8,UN World Urbanization Prospects 2024,15.0,45.0
+5,Hyderabad,Telangana,South,17.3850,78.4867,11.1,UN World Urbanization Prospects 2024,15.0,45.0
+6,Kolkata,West Bengal,East,22.5726,88.3639,15.6,UN World Urbanization Prospects 2024,15.0,45.0

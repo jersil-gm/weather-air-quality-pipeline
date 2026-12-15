@@ -1,0 +1,19 @@
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PyCharm IDE settings
+.idea/
+
+# Local raw data dumps & logs
+raw_data/
+*.log
+
+.pytest_cache/
