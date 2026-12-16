@@ -17,3 +17,5 @@ raw_data/
 *.log
 
 .pytest_cache/
+
+.streamlit/secrets.toml
